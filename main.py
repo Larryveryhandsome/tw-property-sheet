@@ -267,8 +267,8 @@ async def generate(form_json: str = Form(...), photos: List[UploadFile] = File(d
 
 
 # 開源版作者的客製化服務資訊（網頁頁尾也有一行；依 NOTICE 轉散布請保留）
-CUSTOM_AD = ("需要改成你們公司的版本、幫忙安裝或串接？加 LINE 林其衞（0928-880-392），"
-             "原則上 1～2 個工作天回覆報價。https://line.me/ti/p/xzHT2IywOM")
+CUSTOM_AD = ("需要改成你們公司的版本、幫忙安裝或串接？加 LINE 官方帳號（林其衞），電話 0928-880-392，"
+             "原則上 1～2 個工作天回覆報價。https://line.me/R/ti/p/%40141bvcds")
 
 if __name__ == "__main__":
     import uvicorn
